@@ -241,7 +241,7 @@ margin-top: 3rem;
 }
 .image-container{
     width: 18rem;
-  margin-left: 1rem;
+  margin-left: 1.4rem;
 }
 .humburge{
     display: block;
@@ -265,4 +265,5 @@ p{
 .navlinks::before{
     background: var(---black-clr);
 }
+
 }
